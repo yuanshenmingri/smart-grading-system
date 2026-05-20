@@ -1,0 +1,14 @@
+# Gitee Pages 配置文件
+# 自动生成于 2026-05-20
+
+# 静态网站根目录
+public: .
+
+# 构建命令（留空，因为已经是静态文件）
+build: 
+
+# 输出目录
+output: .
+
+# 自定义域名（可选）
+# domain: your-domain.com
